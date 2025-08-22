@@ -1,0 +1,1339 @@
+EA FORUM SCRAPER BULK VERIFICATION RESULTS
+==================================================
+Started: 2025-08-21 22:58:38.016601
+Total runs: 20
+
+=== RUN #1 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-08-28 to 2025-08-29
+Fetching posts from 2025-08-28 to 2025-08-29...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-08-28 to 2025-08-29)...
+Successfully fetched 0 posts from https://forum.effectivealtruism.org/graphql (2025-08-28 to 2025-08-29).
+No posts found for date range 2025-08-28 to 2025-08-29
+No posts found for the random date. Trying another date...
+Attempt 2: Trying 2025-04-04 to 2025-04-05
+Fetching posts from 2025-04-04 to 2025-04-05...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-04-04 to 2025-04-05)...
+Successfully fetched 10 posts from https://forum.effectivealtruism.org/graphql (2025-04-04 to 2025-04-05).
+Selected random post: 'The Bottleneck in AI Policy Isn’t Ethics—It’s Implementation...'
+Post ID: Gtu8sbsopDg9AhoN9
+Comment Count: 4
+
+--- Fetching Comments for Post Gtu8sbsopDg9AhoN9 ---
+    - Fetching comments for post Gtu8sbsopDg9AhoN9...
+    - Retrieved 4 total comments from API
+    - Filtered to 4 comments actually for this post
+Fetched 4 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: Gtu8sbsopDg9AhoN9
+Normalized title: 'the bottleneck in ai policy isnt ethicsits implementation'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='Gtu8sbsopDg9AhoN9' | DB='Gtu8sbsopDg9AhoN9' +
+Title normalized: API='the bottleneck in ai policy isnt ethicsits implementation' | DB='the bottleneck in ai policy isnt ethicsits implementation' +
+Page URL: API='https://forum.effectivealtruism.org/posts/Gtu8sbsopDg9AhoN9/the-bottleneck-in-ai-policy-isn-t-ethics-it-s-implementation' | DB='https://forum.effectivealtruism.org/posts/Gtu8sbsopDg9AhoN9/the-bottleneck-in-ai-policy-isn-t-ethics-it-s-implementation' +
+Base Score: API='10' | DB='10' +
+Comment Count: API='4' | DB='4' +
+Posted At: API='2025-04-04 06:07:13.156000+00:00' | DB='2025-04-04 06:07:13.156000+00:00' +
+Author: API='Tristan D' | DB='Tristan D' +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 4 comments
+Database has 4 comments for this post
++ Both API and DB have comments
+
+Sample DB comments:
+  - ID: sBBxj9APnEZKc4vT8, Author: cb, Score: 2, Words: 51
+  - ID: bcEMte7Ht2Pk9sRoG, Author: Beyond Singularity, Score: 1, Words: 83
+  - ID: cWet3j92Hsk4ihrZP, Author: Tristan D, Score: 1, Words: 64
+  - ID: o62dkMxt9DoATMbr9, Author: Tristan D, Score: 1, Words: 33
++ Found 4 matching comment IDs between API and DB
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-04-04
+Post Title: The Bottleneck in AI Policy Isn’t Ethics—It’s Implementation...
+Post ID: Gtu8sbsopDg9AhoN9
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 22:58:40,007 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-08-28 to 2025-08-29)
+2025-08-21 22:58:43,420 - INFO - Successfully fetched 0 posts from https://forum.effectivealtruism.org/graphql (2025-08-28 to 2025-08-29).
+2025-08-21 22:58:43,420 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-04-04 to 2025-04-05)
+2025-08-21 22:58:46,902 - INFO - Successfully fetched 10 posts from https://forum.effectivealtruism.org/graphql (2025-04-04 to 2025-04-05).
+
+=== END RUN #1 ===
+
+=== RUN #2 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-05-11 to 2025-05-12
+Fetching posts from 2025-05-11 to 2025-05-12...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-05-11 to 2025-05-12)...
+Successfully fetched 5 posts from https://forum.effectivealtruism.org/graphql (2025-05-11 to 2025-05-12).
+Selected random post: 'Consider not donating under $100 to political candidates...'
+Post ID: fe5eXxxzRmH7RjAdF
+Comment Count: 11
+
+--- Fetching Comments for Post fe5eXxxzRmH7RjAdF ---
+    - Fetching comments for post fe5eXxxzRmH7RjAdF...
+    - Retrieved 11 total comments from API
+    - Filtered to 11 comments actually for this post
+Fetched 11 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: fe5eXxxzRmH7RjAdF
+Normalized title: 'consider not donating under 100 to political candidates'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='fe5eXxxzRmH7RjAdF' | DB='fe5eXxxzRmH7RjAdF' +
+Title normalized: API='consider not donating under 100 to political candidates' | DB='consider not donating under 100 to political candidates' +
+Page URL: API='https://forum.effectivealtruism.org/posts/fe5eXxxzRmH7RjAdF/consider-not-donating-under-usd100-to-political-candidates' | DB='https://forum.effectivealtruism.org/posts/fe5eXxxzRmH7RjAdF/consider-not-donating-under-usd100-to-political-candidates' +
+Base Score: API='83' | DB='83' +
+Comment Count: API='11' | DB='11' +
+Posted At: API='2025-05-11 03:22:01.138000+00:00' | DB='2025-05-11 03:22:01.138000+00:00' +
+Author: API='DanielFilan' | DB='DanielFilan' +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 11 comments
+Database has 11 comments for this post
++ Both API and DB have comments
+
+Sample DB comments:
+  - ID: C9k9xqHyosdh92snE, Author: Tim Hua, Score: 10, Words: 25
+  - ID: sfekPdvFLTJfcEvcS, Author: Jason, Score: 2, Words: 109
+  - ID: HCy5JhSYNpRpRbk6b, Author: tlevin, Score: 13, Words: 214
+  - ID: py7kBnpju49C254er, Author: [Unicode name], Score: 6, Words: 136
+  - ID: eARP7YvphwK9y9yXp, Author: Jason, Score: 5, Words: 83
++ Found 5 matching comment IDs between API and DB
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-05-11
+Post Title: Consider not donating under $100 to political candidates...
+Post ID: fe5eXxxzRmH7RjAdF
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 22:58:53,370 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-05-11 to 2025-05-12)
+2025-08-21 22:58:56,740 - INFO - Successfully fetched 5 posts from https://forum.effectivealtruism.org/graphql (2025-05-11 to 2025-05-12).
+
+=== END RUN #2 ===
+
+=== RUN #3 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-07-23 to 2025-07-24
+Fetching posts from 2025-07-23 to 2025-07-24...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-07-23 to 2025-07-24)...
+Successfully fetched 17 posts from https://forum.effectivealtruism.org/graphql (2025-07-23 to 2025-07-24).
+Selected random post: 'Grappling with an Uncomfortable Trade-off: Human Lives vs. Animal Suff...'
+Post ID: af3gMNhTkoDnBDcMA
+Comment Count: 7
+
+--- Fetching Comments for Post af3gMNhTkoDnBDcMA ---
+    - Fetching comments for post af3gMNhTkoDnBDcMA...
+    - Retrieved 7 total comments from API
+    - Filtered to 7 comments actually for this post
+Fetched 7 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: af3gMNhTkoDnBDcMA
+Normalized title: 'grappling with an uncomfortable tradeoff human lives vs animal suffering'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='af3gMNhTkoDnBDcMA' | DB='af3gMNhTkoDnBDcMA' +
+Title normalized: API='grappling with an uncomfortable tradeoff human lives vs animal suffering' | DB='grappling with an uncomfortable tradeoff human lives vs animal suffering' +
+Page URL: API='https://forum.effectivealtruism.org/posts/af3gMNhTkoDnBDcMA/grappling-with-an-uncomfortable-trade-off-human-lives-vs' | DB='https://forum.effectivealtruism.org/posts/af3gMNhTkoDnBDcMA/grappling-with-an-uncomfortable-trade-off-human-lives-vs' +
+Base Score: API='0' | DB='0' +
+Comment Count: API='7' | DB='7' +
+Posted At: API='2025-07-23 14:58:44.270000+00:00' | DB='2025-07-23 14:58:44.270000+00:00' +
+Author: API='tootlife' | DB='tootlife' +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 7 comments
+Database has 7 comments for this post
++ Both API and DB have comments
+
+Sample DB comments:
+  - ID: ZHg4pQMxRTWXjaias, Author: [Unicode name], Score: 3, Words: 92
+  - ID: X5wnYvj7oJP5a99GY, Author: [Unicode name], Score: 1, Words: 225
+  - ID: h9zerHh7m35qRRxLk, Author: [Unicode name], Score: 1, Words: 27
+  - ID: Tytw9kJrHhdWpSjuG, Author: Why?, Score: 0, Words: 647
+  - ID: LD9yfcxsfWqhTkqyj, Author: tootlife, Score: 1, Words: 163
++ Found 5 matching comment IDs between API and DB
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-07-23
+Post Title: Grappling with an Uncomfortable Trade-off: Human Lives vs. Animal Suffering...
+Post ID: af3gMNhTkoDnBDcMA
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 22:59:03,354 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-07-23 to 2025-07-24)
+2025-08-21 22:59:06,866 - INFO - Successfully fetched 17 posts from https://forum.effectivealtruism.org/graphql (2025-07-23 to 2025-07-24).
+
+=== END RUN #3 ===
+
+=== RUN #4 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-02-05 to 2025-02-06
+Fetching posts from 2025-02-05 to 2025-02-06...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-02-05 to 2025-02-06)...
+Successfully fetched 11 posts from https://forum.effectivealtruism.org/graphql (2025-02-05 to 2025-02-06).
+Selected random post: 'What posts would you like someone to write?...'
+Post ID: nDLAXgtgEvXbWwtd5
+Comment Count: 17
+
+--- Fetching Comments for Post nDLAXgtgEvXbWwtd5 ---
+    - Fetching comments for post nDLAXgtgEvXbWwtd5...
+    - Retrieved 0 total comments from API
+    - Filtered to 0 comments actually for this post
+Fetched 0 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: nDLAXgtgEvXbWwtd5
+Normalized title: 'what posts would you like someone to write'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='nDLAXgtgEvXbWwtd5' | DB='nDLAXgtgEvXbWwtd5' +
+Title normalized: API='what posts would you like someone to write' | DB='what posts would you like someone to write' +
+Page URL: API='https://forum.effectivealtruism.org/posts/nDLAXgtgEvXbWwtd5/what-posts-would-you-like-someone-to-write-1' | DB='https://forum.effectivealtruism.org/posts/nDLAXgtgEvXbWwtd5/what-posts-would-you-like-someone-to-write-1' +
+Base Score: API='30' | DB='30' +
+Comment Count: API='17' | DB='17' +
+Posted At: API='2025-02-05 10:33:20.552000+00:00' | DB='2025-02-05 10:33:20.552000+00:00' +
+Author: [Unicode name] +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 0 comments
+Database has 0 comments for this post
++ Both API and DB show 0 comments - consistent!
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-02-05
+Post Title: What posts would you like someone to write?...
+Post ID: nDLAXgtgEvXbWwtd5
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 22:59:13,314 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-02-05 to 2025-02-06)
+2025-08-21 22:59:16,739 - INFO - Successfully fetched 11 posts from https://forum.effectivealtruism.org/graphql (2025-02-05 to 2025-02-06).
+
+=== END RUN #4 ===
+
+=== RUN #5 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-07-11 to 2025-07-12
+Fetching posts from 2025-07-11 to 2025-07-12...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-07-11 to 2025-07-12)...
+Successfully fetched 9 posts from https://forum.effectivealtruism.org/graphql (2025-07-11 to 2025-07-12).
+Selected random post: 'Can for-profit companies create significant, direct impact?...'
+Post ID: Se7gdAbjHPLLnRgbf
+Comment Count: 6
+
+--- Fetching Comments for Post Se7gdAbjHPLLnRgbf ---
+    - Fetching comments for post Se7gdAbjHPLLnRgbf...
+    - Retrieved 6 total comments from API
+    - Filtered to 6 comments actually for this post
+Fetched 6 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: Se7gdAbjHPLLnRgbf
+Normalized title: 'can forprofit companies create significant direct impact'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='Se7gdAbjHPLLnRgbf' | DB='Se7gdAbjHPLLnRgbf' +
+Title normalized: API='can forprofit companies create significant direct impact' | DB='can forprofit companies create significant direct impact' +
+Page URL: API='https://forum.effectivealtruism.org/posts/Se7gdAbjHPLLnRgbf/can-for-profit-companies-create-significant-direct-impact' | DB='https://forum.effectivealtruism.org/posts/Se7gdAbjHPLLnRgbf/can-for-profit-companies-create-significant-direct-impact' +
+Base Score: API='100' | DB='100' +
+Comment Count: API='6' | DB='6' +
+Posted At: API='2025-07-11 15:33:46.712000+00:00' | DB='2025-07-11 15:33:46.712000+00:00' +
+Author: API='T.K.' | DB='Ambitious Impact' X
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 6 comments
+Database has 6 comments for this post
++ Both API and DB have comments
+
+Sample DB comments:
+  - ID: z2g8PDJwobcaJdwuN, Author: [Unicode name], Score: 1, Words: 5
+  - ID: vhD7aS7hATqnwLXvz, Author: [Unicode name], Score: 4, Words: 40
+  - ID: kbQBQxvyCRcfSDHsk, Author: Jason, Score: 2, Words: 96
+  - ID: 59gHTgnoRgbe9XMcw, Author: [Unicode name], Score: 8, Words: 51
+  - ID: Tz9J6sCK8uP3bED28, Author: [Unicode name], Score: 7, Words: 319
++ Found 5 matching comment IDs between API and DB
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-07-11
+Post Title: Can for-profit companies create significant, direct impact?...
+Post ID: Se7gdAbjHPLLnRgbf
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 22:59:23,126 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-07-11 to 2025-07-12)
+2025-08-21 22:59:26,638 - INFO - Successfully fetched 9 posts from https://forum.effectivealtruism.org/graphql (2025-07-11 to 2025-07-12).
+
+=== END RUN #5 ===
+
+=== RUN #6 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-05-19 to 2025-05-20
+Fetching posts from 2025-05-19 to 2025-05-20...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-05-19 to 2025-05-20)...
+Successfully fetched 10 posts from https://forum.effectivealtruism.org/graphql (2025-05-19 to 2025-05-20).
+Selected random post: '[linkpost] One Year in DC...'
+Post ID: mucxWxKjpPQpj5FsD
+Comment Count: 0
+
+--- Fetching Comments for Post mucxWxKjpPQpj5FsD ---
+    - Fetching comments for post mucxWxKjpPQpj5FsD...
+    - Retrieved 0 total comments from API
+    - Filtered to 0 comments actually for this post
+Fetched 0 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: mucxWxKjpPQpj5FsD
+Normalized title: 'linkpost one year in dc'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='mucxWxKjpPQpj5FsD' | DB='mucxWxKjpPQpj5FsD' +
+Title normalized: API='linkpost one year in dc' | DB='linkpost one year in dc' +
+Page URL: API='https://forum.effectivealtruism.org/posts/mucxWxKjpPQpj5FsD/linkpost-one-year-in-dc' | DB='https://forum.effectivealtruism.org/posts/mucxWxKjpPQpj5FsD/linkpost-one-year-in-dc' +
+Base Score: API='66' | DB='66' +
+Comment Count: API='0' | DB='0' +
+Posted At: API='2025-05-19 19:46:55.450000+00:00' | DB='2025-05-19 19:46:55.450000+00:00' +
+Author: API='tlevin' | DB='tlevin' +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 0 comments
+Database has 0 comments for this post
++ Both API and DB show 0 comments - consistent!
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-05-19
+Post Title: [linkpost] One Year in DC...
+Post ID: mucxWxKjpPQpj5FsD
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 22:59:33,083 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-05-19 to 2025-05-20)
+2025-08-21 22:59:36,490 - INFO - Successfully fetched 10 posts from https://forum.effectivealtruism.org/graphql (2025-05-19 to 2025-05-20).
+
+=== END RUN #6 ===
+
+=== RUN #7 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-08-23 to 2025-08-24
+Fetching posts from 2025-08-23 to 2025-08-24...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-08-23 to 2025-08-24)...
+Successfully fetched 0 posts from https://forum.effectivealtruism.org/graphql (2025-08-23 to 2025-08-24).
+No posts found for date range 2025-08-23 to 2025-08-24
+No posts found for the random date. Trying another date...
+Attempt 2: Trying 2025-03-27 to 2025-03-28
+Fetching posts from 2025-03-27 to 2025-03-28...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-03-27 to 2025-03-28)...
+Successfully fetched 6 posts from https://forum.effectivealtruism.org/graphql (2025-03-27 to 2025-03-28).
+Selected random post: 'Suvita is hiring Technology Specialist/Senior Software Engineer...'
+Post ID: yftf4BHBh3LqMzniy
+Comment Count: 0
+
+--- Fetching Comments for Post yftf4BHBh3LqMzniy ---
+    - Fetching comments for post yftf4BHBh3LqMzniy...
+    - Retrieved 0 total comments from API
+    - Filtered to 0 comments actually for this post
+Fetched 0 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: yftf4BHBh3LqMzniy
+Normalized title: 'suvita is hiring technology specialistsenior software engineer'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='yftf4BHBh3LqMzniy' | DB='yftf4BHBh3LqMzniy' +
+Title normalized: API='suvita is hiring technology specialistsenior software engineer' | DB='suvita is hiring technology specialistsenior software engineer' +
+Page URL: API='https://forum.effectivealtruism.org/posts/yftf4BHBh3LqMzniy/suvita-is-hiring-technology-specialist-senior-software' | DB='https://forum.effectivealtruism.org/posts/yftf4BHBh3LqMzniy/suvita-is-hiring-technology-specialist-senior-software' +
+Base Score: API='9' | DB='9' +
+Comment Count: API='0' | DB='0' +
+Posted At: API='2025-03-27 14:36:14.049000+00:00' | DB='2025-03-27 14:36:14.049000+00:00' +
+Author: API='Vinoj' | DB='Vinoj' +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 0 comments
+Database has 0 comments for this post
++ Both API and DB show 0 comments - consistent!
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-03-27
+Post Title: Suvita is hiring Technology Specialist/Senior Software Engineer...
+Post ID: yftf4BHBh3LqMzniy
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 22:59:42,821 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-08-23 to 2025-08-24)
+2025-08-21 22:59:46,244 - INFO - Successfully fetched 0 posts from https://forum.effectivealtruism.org/graphql (2025-08-23 to 2025-08-24).
+2025-08-21 22:59:46,244 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-03-27 to 2025-03-28)
+2025-08-21 22:59:49,621 - INFO - Successfully fetched 6 posts from https://forum.effectivealtruism.org/graphql (2025-03-27 to 2025-03-28).
+
+=== END RUN #7 ===
+
+=== RUN #8 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-01-04 to 2025-01-05
+Fetching posts from 2025-01-04 to 2025-01-05...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-01-04 to 2025-01-05)...
+Successfully fetched 4 posts from https://forum.effectivealtruism.org/graphql (2025-01-04 to 2025-01-05).
+Selected random post: 'AI Lab Retaliation: A Survival Guide...'
+Post ID: zFPxEoh6tFqy4RcwL
+Comment Count: 1
+
+--- Fetching Comments for Post zFPxEoh6tFqy4RcwL ---
+    - Fetching comments for post zFPxEoh6tFqy4RcwL...
+    - Retrieved 1 total comments from API
+    - Filtered to 1 comments actually for this post
+Fetched 1 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: zFPxEoh6tFqy4RcwL
+Normalized title: 'ai lab retaliation a survival guide'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='zFPxEoh6tFqy4RcwL' | DB='zFPxEoh6tFqy4RcwL' +
+Title normalized: API='ai lab retaliation a survival guide' | DB='ai lab retaliation a survival guide' +
+Page URL: API='https://forum.effectivealtruism.org/posts/zFPxEoh6tFqy4RcwL/ai-lab-retaliation-a-survival-guide' | DB='https://forum.effectivealtruism.org/posts/zFPxEoh6tFqy4RcwL/ai-lab-retaliation-a-survival-guide' +
+Base Score: API='8' | DB='8' +
+Comment Count: API='1' | DB='1' +
+Posted At: API='2025-01-04 23:05:41.312000+00:00' | DB='2025-01-04 23:05:41.312000+00:00' +
+Author: API='Jay Ready' | DB='Jay Ready' +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 1 comments
+Database has 1 comments for this post
++ Both API and DB have comments
+
+Sample DB comments:
+  - ID: 4qqxfh3d7zmQEyfRb, Author: SummaryBot, Score: 2, Words: 192
++ Found 1 matching comment IDs between API and DB
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-01-04
+Post Title: AI Lab Retaliation: A Survival Guide...
+Post ID: zFPxEoh6tFqy4RcwL
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 22:59:56,479 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-01-04 to 2025-01-05)
+2025-08-21 22:59:59,827 - INFO - Successfully fetched 4 posts from https://forum.effectivealtruism.org/graphql (2025-01-04 to 2025-01-05).
+
+=== END RUN #8 ===
+
+=== RUN #9 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-06-23 to 2025-06-24
+Fetching posts from 2025-06-23 to 2025-06-24...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-06-23 to 2025-06-24)...
+Successfully fetched 14 posts from https://forum.effectivealtruism.org/graphql (2025-06-23 to 2025-06-24).
+Selected random post: 'Vegan Challenges Are An Underrated Lever For Diet Change...'
+Post ID: gz4dsc8GyPBBbLkMf
+Comment Count: 7
+
+--- Fetching Comments for Post gz4dsc8GyPBBbLkMf ---
+    - Fetching comments for post gz4dsc8GyPBBbLkMf...
+    - Retrieved 7 total comments from API
+    - Filtered to 7 comments actually for this post
+Fetched 7 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: gz4dsc8GyPBBbLkMf
+Normalized title: 'vegan challenges are an underrated lever for diet change'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='gz4dsc8GyPBBbLkMf' | DB='gz4dsc8GyPBBbLkMf' +
+Title normalized: API='vegan challenges are an underrated lever for diet change' | DB='vegan challenges are an underrated lever for diet change' +
+Page URL: API='https://forum.effectivealtruism.org/posts/gz4dsc8GyPBBbLkMf/vegan-challenges-are-an-underrated-lever-for-diet-change' | DB='https://forum.effectivealtruism.org/posts/gz4dsc8GyPBBbLkMf/vegan-challenges-are-an-underrated-lever-for-diet-change' +
+Base Score: API='45' | DB='45' +
+Comment Count: API='7' | DB='7' +
+Posted At: API='2025-06-23 19:22:34.593000+00:00' | DB='2025-06-23 19:22:34.593000+00:00' +
+Author: [Unicode name] +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 7 comments
+Database has 7 comments for this post
++ Both API and DB have comments
+
+Sample DB comments:
+  - ID: pkPearG59r3um2XeK, Author: [Unicode name], Score: 3, Words: 22
+  - ID: twg5zqLNPLHbhsSjz, Author: Jamie_Harris, Score: 3, Words: 122
+  - ID: r2LB4ouinAN3XeTPC, Author: [Unicode name], Score: 1, Words: 10
+  - ID: hZqnaDmHHmwyWJrkL, Author: [Unicode name], Score: 1, Words: 11
+  - ID: wyyjNW9C9iG9JfJSz, Author: [Unicode name], Score: 1, Words: 133
++ Found 5 matching comment IDs between API and DB
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-06-23
+Post Title: Vegan Challenges Are An Underrated Lever For Diet Change...
+Post ID: gz4dsc8GyPBBbLkMf
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 23:00:06,368 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-06-23 to 2025-06-24)
+2025-08-21 23:00:09,881 - INFO - Successfully fetched 14 posts from https://forum.effectivealtruism.org/graphql (2025-06-23 to 2025-06-24).
+
+=== END RUN #9 ===
+
+=== RUN #10 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-01-10 to 2025-01-11
+Fetching posts from 2025-01-10 to 2025-01-11...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-01-10 to 2025-01-11)...
+Successfully fetched 6 posts from https://forum.effectivealtruism.org/graphql (2025-01-10 to 2025-01-11).
+Selected random post: 'How can we get the world to talk about animals’ inviolable rights?...'
+Post ID: sNQ7HdcjYEfvM5WXA
+Comment Count: 19
+
+--- Fetching Comments for Post sNQ7HdcjYEfvM5WXA ---
+    - Fetching comments for post sNQ7HdcjYEfvM5WXA...
+    - Retrieved 19 total comments from API
+    - Filtered to 19 comments actually for this post
+Fetched 19 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: sNQ7HdcjYEfvM5WXA
+Normalized title: 'how can we get the world to talk about animals inviolable rights'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='sNQ7HdcjYEfvM5WXA' | DB='sNQ7HdcjYEfvM5WXA' +
+Title normalized: API='how can we get the world to talk about animals inviolable rights' | DB='how can we get the world to talk about animals inviolable rights' +
+Page URL: API='https://forum.effectivealtruism.org/posts/sNQ7HdcjYEfvM5WXA/how-can-we-get-the-world-to-talk-about-animals-inviolable-1' | DB='https://forum.effectivealtruism.org/posts/sNQ7HdcjYEfvM5WXA/how-can-we-get-the-world-to-talk-about-animals-inviolable-1' +
+Base Score: API='51' | DB='51' +
+Comment Count: API='19' | DB='19' +
+Posted At: API='2025-01-10 13:08:25.919000+00:00' | DB='2025-01-10 13:08:25.919000+00:00' +
+Author: API='David Michelson' | DB='David Michelson' +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 19 comments
+Database has 19 comments for this post
++ Both API and DB have comments
+
+Sample DB comments:
+  - ID: xuKh6WFCHdjGGafit, Author: David Michelson, Score: 1, Words: 41
+  - ID: hn8xaKDfGt9HFEd3c, Author: Benny Smith, Score: 1, Words: 8
+  - ID: ywHwPiahgcvFDcb2S, Author: Benny Smith, Score: 1, Words: 32
+  - ID: myvkYMCbXqw46SsNr, Author: SummaryBot, Score: 10, Words: 179
+  - ID: pANWAni5fiF58pBMM, Author: Benny Smith, Score: 6, Words: 53
++ Found 5 matching comment IDs between API and DB
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-01-10
+Post Title: How can we get the world to talk about animals’ inviolable rights?...
+Post ID: sNQ7HdcjYEfvM5WXA
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 23:00:16,713 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-01-10 to 2025-01-11)
+2025-08-21 23:00:20,087 - INFO - Successfully fetched 6 posts from https://forum.effectivealtruism.org/graphql (2025-01-10 to 2025-01-11).
+
+=== END RUN #10 ===
+
+=== RUN #11 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-04-27 to 2025-04-28
+Fetching posts from 2025-04-27 to 2025-04-28...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-04-27 to 2025-04-28)...
+Successfully fetched 3 posts from https://forum.effectivealtruism.org/graphql (2025-04-27 to 2025-04-28).
+Selected random post: 'The case for multi-decade timelines [Linkpost]...'
+Post ID: tTzztd2vuDj8Nt7jC
+Comment Count: 9
+
+--- Fetching Comments for Post tTzztd2vuDj8Nt7jC ---
+    - Fetching comments for post tTzztd2vuDj8Nt7jC...
+    - Retrieved 9 total comments from API
+    - Filtered to 9 comments actually for this post
+Fetched 9 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: tTzztd2vuDj8Nt7jC
+Normalized title: 'the case for multidecade timelines linkpost'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='tTzztd2vuDj8Nt7jC' | DB='tTzztd2vuDj8Nt7jC' +
+Title normalized: API='the case for multidecade timelines linkpost' | DB='the case for multidecade timelines linkpost' +
+Page URL: API='https://forum.effectivealtruism.org/posts/tTzztd2vuDj8Nt7jC/the-case-for-multi-decade-timelines-linkpost' | DB='https://forum.effectivealtruism.org/posts/tTzztd2vuDj8Nt7jC/the-case-for-multi-decade-timelines-linkpost' +
+Base Score: API='50' | DB='50' +
+Comment Count: API='9' | DB='9' +
+Posted At: API='2025-04-27 20:34:25.226000+00:00' | DB='2025-04-27 20:34:25.226000+00:00' +
+Author: API='Sharmake' | DB='Sharmake' +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 9 comments
+Database has 9 comments for this post
++ Both API and DB have comments
+
+Sample DB comments:
+  - ID: hbiCHutoayEyBvkg5, Author: [Unicode name], Score: 8, Words: 6
+  - ID: Bv28Yvofdc96ZqYJj, Author: [Unicode name], Score: 5, Words: 484
+  - ID: yGkvCqtdv9BWAZ2Qd, Author: Sharmake, Score: 2, Words: 27
+  - ID: SHCwR6cwPNXrNwTk4, Author: Sharmake, Score: 2, Words: 29
+  - ID: 4GFHDpN8vcBd9e2ha, Author: Sharmake, Score: 2, Words: 63
++ Found 5 matching comment IDs between API and DB
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-04-27
+Post Title: The case for multi-decade timelines [Linkpost]...
+Post ID: tTzztd2vuDj8Nt7jC
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 23:00:26,708 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-04-27 to 2025-04-28)
+2025-08-21 23:00:30,101 - INFO - Successfully fetched 3 posts from https://forum.effectivealtruism.org/graphql (2025-04-27 to 2025-04-28).
+
+=== END RUN #11 ===
+
+=== RUN #12 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-07-14 to 2025-07-15
+Fetching posts from 2025-07-14 to 2025-07-15...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-07-14 to 2025-07-15)...
+Successfully fetched 15 posts from https://forum.effectivealtruism.org/graphql (2025-07-14 to 2025-07-15).
+Selected random post: 'Applications Open for EAGxIndia 2025!...'
+Post ID: gDwKGS7SHZSaWJnFP
+Comment Count: 0
+
+--- Fetching Comments for Post gDwKGS7SHZSaWJnFP ---
+    - Fetching comments for post gDwKGS7SHZSaWJnFP...
+    - Retrieved 0 total comments from API
+    - Filtered to 0 comments actually for this post
+Fetched 0 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: gDwKGS7SHZSaWJnFP
+Normalized title: 'applications open for eagxindia 2025'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='gDwKGS7SHZSaWJnFP' | DB='gDwKGS7SHZSaWJnFP' +
+Title normalized: API='applications open for eagxindia 2025' | DB='applications open for eagxindia 2025' +
+Page URL: API='https://forum.effectivealtruism.org/posts/gDwKGS7SHZSaWJnFP/applications-open-for-eagxindia-2025' | DB='https://forum.effectivealtruism.org/posts/gDwKGS7SHZSaWJnFP/applications-open-for-eagxindia-2025' +
+Base Score: API='6' | DB='6' +
+Comment Count: API='0' | DB='0' +
+Posted At: API='2025-07-14 15:01:23.222000+00:00' | DB='2025-07-14 15:01:23.222000+00:00' +
+Author: API='Uma Kalkar' | DB='Agru' X
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 0 comments
+Database has 0 comments for this post
++ Both API and DB show 0 comments - consistent!
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-07-14
+Post Title: Applications Open for EAGxIndia 2025!...
+Post ID: gDwKGS7SHZSaWJnFP
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 23:00:36,577 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-07-14 to 2025-07-15)
+2025-08-21 23:00:39,982 - INFO - Successfully fetched 15 posts from https://forum.effectivealtruism.org/graphql (2025-07-14 to 2025-07-15).
+
+=== END RUN #12 ===
+
+=== RUN #13 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-02-24 to 2025-02-25
+Fetching posts from 2025-02-24 to 2025-02-25...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-02-24 to 2025-02-25)...
+Successfully fetched 13 posts from https://forum.effectivealtruism.org/graphql (2025-02-24 to 2025-02-25).
+Selected random post: 'Space Governance is not a cause area...'
+Post ID: 6kwbebYw2eHKCqyCL
+Comment Count: 10
+
+--- Fetching Comments for Post 6kwbebYw2eHKCqyCL ---
+    - Fetching comments for post 6kwbebYw2eHKCqyCL...
+    - Retrieved 10 total comments from API
+    - Filtered to 10 comments actually for this post
+Fetched 10 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: 6kwbebYw2eHKCqyCL
+Normalized title: 'space governance is not a cause area'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='6kwbebYw2eHKCqyCL' | DB='6kwbebYw2eHKCqyCL' +
+Title normalized: API='space governance is not a cause area' | DB='space governance is not a cause area' +
+Page URL: API='https://forum.effectivealtruism.org/posts/6kwbebYw2eHKCqyCL/space-governance-is-not-a-cause-area' | DB='https://forum.effectivealtruism.org/posts/6kwbebYw2eHKCqyCL/space-governance-is-not-a-cause-area' +
+Base Score: API='24' | DB='24' +
+Comment Count: API='10' | DB='10' +
+Posted At: API='2025-02-24 14:47:36.845000+00:00' | DB='2025-02-24 14:47:36.845000+00:00' +
+Author: API='JordanStone' | DB='JordanStone' +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 10 comments
+Database has 10 comments for this post
++ Both API and DB have comments
+
+Sample DB comments:
+  - ID: cdefhYgEi8svDKgNE, Author: David T, Score: 10, Words: 341
+  - ID: JmvKQwWhArkhYBoEs, Author: David T, Score: 4, Words: 96
+  - ID: jLp4KmTKTfKcXfY2Y, Author: Davidmanheim, Score: 4, Words: 63
+  - ID: 2NWuBYtf5MxdeBDm2, Author: JordanStone, Score: 3, Words: 86
+  - ID: hyjezWNZWvTgruzXS, Author: Davidmanheim, Score: 2, Words: 4
++ Found 5 matching comment IDs between API and DB
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-02-24
+Post Title: Space Governance is not a cause area...
+Post ID: 6kwbebYw2eHKCqyCL
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 23:00:46,433 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-02-24 to 2025-02-25)
+2025-08-21 23:00:49,994 - INFO - Successfully fetched 13 posts from https://forum.effectivealtruism.org/graphql (2025-02-24 to 2025-02-25).
+
+=== END RUN #13 ===
+
+=== RUN #14 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-03-31 to 2025-04-01
+Fetching posts from 2025-03-31 to 2025-04-01...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-03-31 to 2025-04-01)...
+Successfully fetched 9 posts from https://forum.effectivealtruism.org/graphql (2025-03-31 to 2025-04-01).
+Selected random post: 'Architecting Trust: A Conceptual Blueprint for Verifiable AI Governanc...'
+Post ID: KgcvBkyQDw65mTJ79
+Comment Count: 0
+
+--- Fetching Comments for Post KgcvBkyQDw65mTJ79 ---
+    - Fetching comments for post KgcvBkyQDw65mTJ79...
+    - Retrieved 0 total comments from API
+    - Filtered to 0 comments actually for this post
+Fetched 0 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: KgcvBkyQDw65mTJ79
+Normalized title: 'architecting trust a conceptual blueprint for verifiable ai governance'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='KgcvBkyQDw65mTJ79' | DB='KgcvBkyQDw65mTJ79' +
+Title normalized: API='architecting trust a conceptual blueprint for verifiable ai governance' | DB='architecting trust a conceptual blueprint for verifiable ai governance' +
+Page URL: API='https://forum.effectivealtruism.org/posts/KgcvBkyQDw65mTJ79/architecting-trust-a-conceptual-blueprint-for-verifiable-ai' | DB='https://forum.effectivealtruism.org/posts/KgcvBkyQDw65mTJ79/architecting-trust-a-conceptual-blueprint-for-verifiable-ai' +
+Base Score: API='3' | DB='3' +
+Comment Count: API='0' | DB='0' +
+Posted At: API='2025-03-31 18:48:06.511000+00:00' | DB='2025-03-31 18:48:06.511000+00:00' +
+Author: API='Ihor Ivliev' | DB='Ihor Ivliev' +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 0 comments
+Database has 0 comments for this post
++ Both API and DB show 0 comments - consistent!
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-03-31
+Post Title: Architecting Trust: A Conceptual Blueprint for Verifiable AI Governance...
+Post ID: KgcvBkyQDw65mTJ79
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 23:00:56,408 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-03-31 to 2025-04-01)
+2025-08-21 23:00:59,889 - INFO - Successfully fetched 9 posts from https://forum.effectivealtruism.org/graphql (2025-03-31 to 2025-04-01).
+
+=== END RUN #14 ===
+
+=== RUN #15 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-04-18 to 2025-04-19
+Fetching posts from 2025-04-18 to 2025-04-19...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-04-18 to 2025-04-19)...
+Successfully fetched 16 posts from https://forum.effectivealtruism.org/graphql (2025-04-18 to 2025-04-19).
+Selected random post: 'Human and HPV Genes Combine to Form Extrachromosomal DNA that Promotes...'
+Post ID: RZ29w3zS4PPLFhXE9
+Comment Count: 1
+
+--- Fetching Comments for Post RZ29w3zS4PPLFhXE9 ---
+    - Fetching comments for post RZ29w3zS4PPLFhXE9...
+    - Retrieved 1 total comments from API
+    - Filtered to 1 comments actually for this post
+Fetched 1 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: RZ29w3zS4PPLFhXE9
+Normalized title: 'human and hpv genes combine to form extrachromosomal dna that promotes oropharyngeal tumor growth'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='RZ29w3zS4PPLFhXE9' | DB='RZ29w3zS4PPLFhXE9' +
+Title normalized: API='human and hpv genes combine to form extrachromosomal dna that promotes oropharyngeal tumor growth' | DB='human and hpv genes combine to form extrachromosomal dna that promotes oropharyngeal tumor growth' +
+Page URL: API='https://forum.effectivealtruism.org/posts/RZ29w3zS4PPLFhXE9/human-and-hpv-genes-combine-to-form-extrachromosomal-dna' | DB='https://forum.effectivealtruism.org/posts/RZ29w3zS4PPLFhXE9/human-and-hpv-genes-combine-to-form-extrachromosomal-dna' +
+Base Score: API='-1' | DB='-1' +
+Comment Count: API='1' | DB='1' +
+Posted At: API='2025-04-18 02:09:48.689000+00:00' | DB='2025-04-18 02:09:48.689000+00:00' +
+Author: API='Connor Wood' | DB='Connor Wood' +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 1 comments
+Database has 1 comments for this post
++ Both API and DB have comments
+
+Sample DB comments:
+  - ID: fud2ym3Rpr7Jqerut, Author: [Unicode name], Score: 2, Words: 31
++ Found 1 matching comment IDs between API and DB
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-04-18
+Post Title: Human and HPV Genes Combine to Form Extrachromosomal DNA that Promotes Oropharyngeal Tumor Growth...
+Post ID: RZ29w3zS4PPLFhXE9
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 23:01:06,294 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-04-18 to 2025-04-19)
+2025-08-21 23:01:09,811 - INFO - Successfully fetched 16 posts from https://forum.effectivealtruism.org/graphql (2025-04-18 to 2025-04-19).
+
+=== END RUN #15 ===
+
+=== RUN #16 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-07-13 to 2025-07-14
+Fetching posts from 2025-07-13 to 2025-07-14...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-07-13 to 2025-07-14)...
+Successfully fetched 6 posts from https://forum.effectivealtruism.org/graphql (2025-07-13 to 2025-07-14).
+Selected random post: 'Debate: organisations using Rethink Priorities’ mainline welfare range...'
+Post ID: 48pwtmGtZfYHmqkur
+Comment Count: 66
+
+--- Fetching Comments for Post 48pwtmGtZfYHmqkur ---
+    - Fetching comments for post 48pwtmGtZfYHmqkur...
+    - Retrieved 66 total comments from API
+    - Filtered to 66 comments actually for this post
+Fetched 66 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: 48pwtmGtZfYHmqkur
+Normalized title: 'debate organisations using rethink priorities mainline welfare ranges should consider effects on soil nematodes mites and springtails or at least be transparent about their reasons for neglecting them'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='48pwtmGtZfYHmqkur' | DB='48pwtmGtZfYHmqkur' +
+Title normalized: API='debate organisations using rethink priorities mainline welfare ranges should consider effects on soil nematodes mites and springtails or at least be transparent about their reasons for neglecting them' | DB='debate organisations using rethink priorities mainline welfare ranges should consider effects on soil nematodes mites and springtails or at least be transparent about their reasons for neglecting them' +
+Page URL: API='https://forum.effectivealtruism.org/posts/48pwtmGtZfYHmqkur/debate-organisations-using-rethink-priorities-mainline' | DB='https://forum.effectivealtruism.org/posts/48pwtmGtZfYHmqkur/debate-organisations-using-rethink-priorities-mainline' +
+Base Score: API='30' | DB='30' +
+Comment Count: API='66' | DB='66' +
+Posted At: API='2025-07-13 11:41:15.327000+00:00' | DB='2025-07-13 11:41:15.327000+00:00' +
+Author: [Unicode name] +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 66 comments
+Database has 66 comments for this post
++ Both API and DB have comments
+
+Sample DB comments:
+  - ID: RhkQnpan4WTTozvRq, Author: [Unicode name], Score: 3, Words: 228
+  - ID: EcRCxCCZNdhkDiMQp, Author: [Unicode name], Score: 4, Words: 132
+  - ID: 89jMeE9QAgqsSA7wB, Author: [Unicode name], Score: 4, Words: 501
+  - ID: DAxDXDMqom54CGNXN, Author: [Unicode name], Score: 3, Words: 13
+  - ID: jNMsXY8AijXAShHD5, Author: [Unicode name], Score: 2, Words: 190
++ Found 5 matching comment IDs between API and DB
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-07-13
+Post Title: Debate: organisations using Rethink Priorities’ mainline welfare ranges should consider effects on s...
+Post ID: 48pwtmGtZfYHmqkur
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 23:01:16,396 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-07-13 to 2025-07-14)
+2025-08-21 23:01:19,918 - INFO - Successfully fetched 6 posts from https://forum.effectivealtruism.org/graphql (2025-07-13 to 2025-07-14).
+
+=== END RUN #16 ===
+
+=== RUN #17 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-03-09 to 2025-03-10
+Fetching posts from 2025-03-09 to 2025-03-10...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-03-09 to 2025-03-10)...
+Successfully fetched 2 posts from https://forum.effectivealtruism.org/graphql (2025-03-09 to 2025-03-10).
+Selected random post: 'Announcing EveryDrop:  Progress Update on Our Gamified Daily Giving Ap...'
+Post ID: Eg8SQ8LbFjXhgP3vL
+Comment Count: 5
+
+--- Fetching Comments for Post Eg8SQ8LbFjXhgP3vL ---
+    - Fetching comments for post Eg8SQ8LbFjXhgP3vL...
+    - Retrieved 5 total comments from API
+    - Filtered to 5 comments actually for this post
+Fetched 5 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: Eg8SQ8LbFjXhgP3vL
+Normalized title: 'announcing everydrop progress update on our gamified daily giving app'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='Eg8SQ8LbFjXhgP3vL' | DB='Eg8SQ8LbFjXhgP3vL' +
+Title normalized: API='announcing everydrop progress update on our gamified daily giving app' | DB='announcing everydrop progress update on our gamified daily giving app' +
+Page URL: API='https://forum.effectivealtruism.org/posts/Eg8SQ8LbFjXhgP3vL/announcing-everydrop-progress-update-on-our-gamified-daily' | DB='https://forum.effectivealtruism.org/posts/Eg8SQ8LbFjXhgP3vL/announcing-everydrop-progress-update-on-our-gamified-daily' +
+Base Score: API='52' | DB='52' +
+Comment Count: API='5' | DB='5' +
+Posted At: API='2025-03-09 11:36:25.694000+00:00' | DB='2025-03-09 11:36:25.694000+00:00' +
+Author: API='Joseph Sarvary' | DB='Joseph Sarvary' +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 5 comments
+Database has 5 comments for this post
++ Both API and DB have comments
+
+Sample DB comments:
+  - ID: QpeYnt7G8FsKNeGSg, Author: Simon Newstead, Score: 11, Words: 107
+  - ID: E7f3w2veNhdGspaAd, Author: [Unicode name], Score: 2, Words: 50
+  - ID: tbLXw6oBDqfZoPR7X, Author: [Unicode name], Score: 2, Words: 27
+  - ID: Xr7cGTnXskFjsdmA7, Author: Joseph Sarvary, Score: 1, Words: 65
+  - ID: NHBJFwj34Yam5Nn9q, Author: Joseph Sarvary, Score: 1, Words: 141
++ Found 5 matching comment IDs between API and DB
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-03-09
+Post Title: Announcing EveryDrop:  Progress Update on Our Gamified Daily Giving App"...
+Post ID: Eg8SQ8LbFjXhgP3vL
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 23:01:27,055 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-03-09 to 2025-03-10)
+2025-08-21 23:01:30,848 - INFO - Successfully fetched 2 posts from https://forum.effectivealtruism.org/graphql (2025-03-09 to 2025-03-10).
+
+=== END RUN #17 ===
+
+=== RUN #18 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-04-21 to 2025-04-22
+Fetching posts from 2025-04-21 to 2025-04-22...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-04-21 to 2025-04-22)...
+Successfully fetched 16 posts from https://forum.effectivealtruism.org/graphql (2025-04-21 to 2025-04-22).
+Selected random post: 'An Argument for Objective Morality Grounded in Conscious Experience...'
+Post ID: nxycDuCgZnx4JuGHq
+Comment Count: 3
+
+--- Fetching Comments for Post nxycDuCgZnx4JuGHq ---
+    - Fetching comments for post nxycDuCgZnx4JuGHq...
+    - Retrieved 3 total comments from API
+    - Filtered to 3 comments actually for this post
+Fetched 3 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: nxycDuCgZnx4JuGHq
+Normalized title: 'an argument for objective morality grounded in conscious experience'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='nxycDuCgZnx4JuGHq' | DB='nxycDuCgZnx4JuGHq' +
+Title normalized: API='an argument for objective morality grounded in conscious experience' | DB='an argument for objective morality grounded in conscious experience' +
+Page URL: API='https://forum.effectivealtruism.org/posts/nxycDuCgZnx4JuGHq/an-argument-for-objective-morality-grounded-in-conscious' | DB='https://forum.effectivealtruism.org/posts/nxycDuCgZnx4JuGHq/an-argument-for-objective-morality-grounded-in-conscious' +
+Base Score: API='1' | DB='1' +
+Comment Count: API='3' | DB='3' +
+Posted At: API='2025-04-21 05:25:43.107000+00:00' | DB='2025-04-21 05:25:43.107000+00:00' +
+Author: API='Sogardson' | DB='Sogardson' +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 3 comments
+Database has 3 comments for this post
++ Both API and DB have comments
+
+Sample DB comments:
+  - ID: Dccae6nCbF5bGcHoa, Author: Hay, Score: 2, Words: 134
+  - ID: SdK8onZWQW4NZR5yv, Author: nathan98000, Score: 1, Words: 125
+  - ID: a9ba6qD3GQjv92TLy, Author: idea21, Score: 1, Words: 263
++ Found 3 matching comment IDs between API and DB
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-04-21
+Post Title: An Argument for Objective Morality Grounded in Conscious Experience...
+Post ID: nxycDuCgZnx4JuGHq
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 23:01:37,451 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-04-21 to 2025-04-22)
+2025-08-21 23:01:41,001 - INFO - Successfully fetched 16 posts from https://forum.effectivealtruism.org/graphql (2025-04-21 to 2025-04-22).
+
+=== END RUN #18 ===
+
+=== RUN #19 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-01-20 to 2025-01-21
+Fetching posts from 2025-01-20 to 2025-01-21...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-01-20 to 2025-01-21)...
+Successfully fetched 6 posts from https://forum.effectivealtruism.org/graphql (2025-01-20 to 2025-01-21).
+Selected random post: 'Worries about latent reasoning in LLMs...'
+Post ID: sNkua636jSni6Jftt
+Comment Count: 1
+
+--- Fetching Comments for Post sNkua636jSni6Jftt ---
+    - Fetching comments for post sNkua636jSni6Jftt...
+    - Retrieved 1 total comments from API
+    - Filtered to 1 comments actually for this post
+Fetched 1 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: sNkua636jSni6Jftt
+Normalized title: 'worries about latent reasoning in llms'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='sNkua636jSni6Jftt' | DB='sNkua636jSni6Jftt' +
+Title normalized: API='worries about latent reasoning in llms' | DB='worries about latent reasoning in llms' +
+Page URL: API='https://forum.effectivealtruism.org/posts/sNkua636jSni6Jftt/worries-about-latent-reasoning-in-llms' | DB='https://forum.effectivealtruism.org/posts/sNkua636jSni6Jftt/worries-about-latent-reasoning-in-llms' +
+Base Score: API='20' | DB='20' +
+Comment Count: API='1' | DB='1' +
+Posted At: API='2025-01-20 09:09:02.373000+00:00' | DB='2025-01-20 09:09:02.373000+00:00' +
+Author: API='CBiddulph' | DB='CBiddulph' +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 1 comments
+Database has 1 comments for this post
++ Both API and DB have comments
+
+Sample DB comments:
+  - ID: 8Cve4bhi5LNnox9bv, Author: SummaryBot, Score: 1, Words: 213
++ Found 1 matching comment IDs between API and DB
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-01-20
+Post Title: Worries about latent reasoning in LLMs...
+Post ID: sNkua636jSni6Jftt
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 23:01:47,424 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-01-20 to 2025-01-21)
+2025-08-21 23:01:50,882 - INFO - Successfully fetched 6 posts from https://forum.effectivealtruism.org/graphql (2025-01-20 to 2025-01-21).
+
+=== END RUN #19 ===
+
+=== RUN #20 ===
+Exit Code: 0
+STDOUT:
+=== EA Forum Post & Comment Verification Test ===
+
+Generated random date range: 2025-02-11 to 2025-02-12
+Fetching posts from 2025-02-11 to 2025-02-12...
+Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-02-11 to 2025-02-12)...
+Successfully fetched 10 posts from https://forum.effectivealtruism.org/graphql (2025-02-11 to 2025-02-12).
+Selected random post: 'Vote for videos about EA charities! (Project for Awesome 2025)...'
+Post ID: JWWWHiNxtvfEYPQgi
+Comment Count: 6
+
+--- Fetching Comments for Post JWWWHiNxtvfEYPQgi ---
+    - Fetching comments for post JWWWHiNxtvfEYPQgi...
+    - Retrieved 6 total comments from API
+    - Filtered to 6 comments actually for this post
+Fetched 6 comments from API
+
+--- Connecting to Database ---
+Database connection successful
+
+--- Verifying Post in Database ---
+Looking for post ID: JWWWHiNxtvfEYPQgi
+Normalized title: 'vote for videos about ea charities project for awesome 2025'
++ POST FOUND in database!
+
+--- Field Comparison ---
+Post ID: API='JWWWHiNxtvfEYPQgi' | DB='JWWWHiNxtvfEYPQgi' +
+Title normalized: API='vote for videos about ea charities project for awesome 2025' | DB='vote for videos about ea charities project for awesome 2025' +
+Page URL: API='https://forum.effectivealtruism.org/posts/JWWWHiNxtvfEYPQgi/vote-for-videos-about-ea-charities-project-for-awesome-2025' | DB='https://forum.effectivealtruism.org/posts/JWWWHiNxtvfEYPQgi/vote-for-videos-about-ea-charities-project-for-awesome-2025' +
+Base Score: API='99' | DB='99' +
+Comment Count: API='6' | DB='6' +
+Posted At: API='2025-02-11 17:29:50.058000+00:00' | DB='2025-02-11 17:29:50.058000+00:00' +
+Author: API='EA_ProjectForAwesome' | DB='EA_ProjectForAwesome' +
+Source Type: DB='EA Forum'
+
+--- Verifying Comments in Database ---
+API returned 6 comments
+Database has 6 comments for this post
++ Both API and DB have comments
+
+Sample DB comments:
+  - ID: pg3bGst5BmuynKD2c, Author: Melanie Brennan, Score: 6, Words: 28
+  - ID: f7JZyiLxEXhdnxzHF, Author: LauraSofia, Score: 5, Words: 57
+  - ID: fWobfptnvu93jrqdG, Author: Melanie Brennan, Score: 4, Words: 62
+  - ID: 29qW257Cii2qCvMcD, Author: EA_ProjectForAwesome, Score: 3, Words: 15
+  - ID: GSofKHw2BgpGZ3bfp, Author: [Unicode name], Score: 2, Words: 18
++ Found 5 matching comment IDs between API and DB
+
+=== VERIFICATION SUMMARY ===
+Random Date: 2025-02-11
+Post Title: Vote for videos about EA charities! (Project for Awesome 2025)...
+Post ID: JWWWHiNxtvfEYPQgi
+Post in DB: + VERIFIED
+Comments in DB: + VERIFIED
+Overall Status: + PASS
+
++ Data integrity check PASSED! The scraper is working correctly.
+
+Database connection closed.
+
+STDERR:
+2025-08-21 23:01:57,432 - INFO - Executing GraphQL query for posts from https://forum.effectivealtruism.org/graphql (2025-02-11 to 2025-02-12)
+2025-08-21 23:02:00,917 - INFO - Successfully fetched 10 posts from https://forum.effectivealtruism.org/graphql (2025-02-11 to 2025-02-12).
+
+=== END RUN #20 ===
+
+
+==================================================
+BULK VERIFICATION SUMMARY
+==================================================
+Completed: 2025-08-21 23:02:05.581305
+Total runs attempted: 20
+Successful script executions: 20
+Failed script executions: 0
+Verification PASSES: 20
+Verification FAILURES: 0
+Success rate: 100.0%
+
+🎉 ALL VERIFICATIONS PASSED! Scraper data integrity is excellent.
